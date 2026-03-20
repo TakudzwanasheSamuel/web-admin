@@ -130,7 +130,8 @@ export default function Landing() {
 
           <div className="flex flex-wrap gap-4 items-center">
             <a
-              href="/downloads/keystone-bi-latest.apk"
+              href="https://github.com/TakudzwanasheSamuel/web-admin/releases/download/v1.0.0/keystone-bi-latest.apk"
+              download="keystone-bi-latest.apk"
               className="inline-flex items-center gap-2 px-4 py-3 rounded-xl bg-gray-900 border border-gray-800 text-sm font-semibold text-gray-200 hover:border-emerald-500 hover:text-emerald-300 transition"
             >
               <span className="text-xl">⬇️</span>
